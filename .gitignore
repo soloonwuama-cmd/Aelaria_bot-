@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*.db
+data/
+service_account.json
+google_service_account.json
+google_credentials.json

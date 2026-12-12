@@ -130,7 +130,7 @@ def main() -> None:
             "Missing DISCORD_TOKEN. Set it in the platform environment variables "
             "(Railway/Heroku/etc.) or in a local .env file."
         )
-    bot.run("DISCORD_TOKEN")
+    bot.run(os.getenv("DISCORD_TOKEN"))
 
 
 if __name__ == "__main__":
